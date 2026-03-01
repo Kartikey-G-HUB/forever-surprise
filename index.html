@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>For My Forever ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="stars"></div>
+
+<audio id="bgMusic" loop>
+    <source src="song.mp3" type="audio/mpeg">
+</audio>
+
+<div class="popup" id="popup"></div>
+
+<!-- Screen 1 -->
+<div class="screen">
+    <h1>Hey My Beautiful ❤️</h1>
+    <p>This is something made only for you...</p>
+    <button onclick="nextScreen()">Begin Our Story ✨</button>
+</div>
+
+<!-- Screen 2 Photos -->
+<div class="screen hidden">
+    <h2>Our Beautiful Memories 📸</h2>
+    <img id="slideImage" src="pic1.jpg" class="photo">
+    <button onclick="nextScreen()">Next ➜</button>
+</div>
+
+<!-- Screen 3 Video 1 -->
+<div class="screen hidden">
+    <h2>One Special Moment 🎥</h2>
+    <video controls>
+        <source src="video1.mp4" type="video/mp4">
+    </video>
+    <button onclick="nextScreen()">Next ➜</button>
+</div>
+
+<!-- Screen 4 Video 2 -->
+<div class="screen hidden">
+    <h2>Another Beautiful Memory 💕</h2>
+    <video controls>
+        <source src="video2.mp4" type="video/mp4">
+    </video>
+    <button onclick="nextScreen()">Next ➜</button>
+</div>
+
+<!-- Screen 5 Letter -->
+<div class="screen hidden">
+    <h2>From My Heart 💖</h2>
+    <p id="letter"></p>
+    <button onclick="nextScreen()">Continue ➜</button>
+</div>
+
+<!-- Screen 6 Cute Question -->
+<div class="screen hidden">
+    <h2>Can I Ask You Something? 🥺</h2>
+    <p>Will you promise to stay with me through every happy and tough moment?</p>
+    <button onclick="nextScreen()">Yes Always ❤️</button>
+</div>
+
+<!-- Screen 7 Final Proposal -->
+<div class="screen hidden">
+    <h2>Will You Be My Forever Valentine? 💍</h2>
+    <button id="yesBtn">YESSS ❤️</button>
+    <button id="noBtn">No 😢</button>
+</div>
+
+<!-- Final Screen -->
+<div class="screen hidden" id="finalScreen">
+    <h1>She Said YES 💖</h1>
+    <h2>Forever Starts Now ✨</h2>
+    <p>I promise to love you, respect you and protect our bond always.</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
